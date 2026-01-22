@@ -529,7 +529,9 @@ footer h1 {
   text-align: center;
 }
 .cart-container {
+  display: none;
   position: absolute;
+
   /* left: 50%; */
   right: 0;
   background: aqua;
@@ -567,6 +569,7 @@ footer h1 {
 }
 .show-cart {
   width: 900px;
+  display: block;
 }
 /*-------------------------------------------------*/
 .footer-2 {
