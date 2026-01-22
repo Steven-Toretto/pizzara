@@ -3,6 +3,7 @@ const cartContainer = document.querySelector(".cart-container");
 const cartButtons = document.querySelectorAll(".btn");
 const cartItems = [];
 const cartCounter = document.querySelector(".cartCount");
+const carItemsContainer = document.querySelector(".inner-div")
 
 cartIcon.addEventListener("click", () => {
   cartContainer.classList.toggle("show-cart");
@@ -54,7 +55,7 @@ for (let button of cartButtons) {
 }
 //!!!
 function updateCartContainer() {
-  cartContainer.innerHTML = "";
+  carItemsContainer.innerHTML = "";
   cartItems.map((cartItem) => {
     const cartItemRow = document.createElement("div");
     cartItemRow.classList.add("car-titem");
@@ -74,7 +75,7 @@ function updateCartContainer() {
     //select class with class select all elem in e~ class
     //1.use reduce method, loop arra
     //2.declare variable and initialize with zero
-    cartContainer.appendChild(cartItemRow);
+    carItemsContainer.appendChild(cartItemRow);
   });
 
   const totalContainer = document.createElement("div");
@@ -82,7 +83,7 @@ function updateCartContainer() {
   totalContainer.innerHTML = `
      <h3>Total:Ksh. <span class='total'>3000</span></h3>
 `;
-  cartContainer.appendChild(totalContainer);
+  carItemsContainer.appendChild(totalContainer);
   //calling updatePrice() at the end so the total is calculated immediately.
   updatePrice();
 }

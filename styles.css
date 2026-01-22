@@ -512,6 +512,7 @@ footer h1 {
 .count {
   position: relative;
   display: inline-block;
+  cursor: pointer;
 }
 
 .cartCount {
@@ -536,6 +537,7 @@ footer h1 {
   height: auto;
   margin: 0 auto;
   padding: 20px;
+  cursor: pointer;
 }
 /* --------------- */
 .cart-header,
