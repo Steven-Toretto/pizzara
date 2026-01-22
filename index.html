@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -22,20 +22,50 @@
           </div>
 
           <div class="profile">
-            <img src="./images/shopping-cart.png" alt="" />
+            <div class="count">
+              <img src="./images/shopping-cart.png" alt="" class="icon" />
+              <!-- <i class="fas fa-shopping-cart"></i> -->
+              <span class="cartCount">0</span>
+            </div>
+
             <img src="./images/avatar.png" alt="" />
           </div>
 
-          <div class="hamburger">
+          <!-- <div class="hamburger">
             <img src="./images/icons8-hamburger-50.png" alt="" />
-          </div>
+          </div> -->
         </div>
       </nav>
+      <!--  -->
+      <div class="cart-container">
+        <div class="cart-header">
+          <div>Images</div>
+          <div>Name</div>
+          <div>Price</div>
+          <div>Quantity</div>
+          <div>Total</div>
+        </div>
+
+        <!-- <div class="car-titem">
+          <img src="./images/kebab.png" alt="img" width="40px"/>
+          <div>Margherita</div>
+          <div>Ksh.800</div>
+          <div class="quantity">
+            <p>-</p>
+            <p>1</p>
+            <p>+</p>
+          </div>
+          <div>Ksh.1500</div>
+        </div> -->
+      </div>
 
       <section class="hero">
         <div class="hero-content">
           <p class="head-p">Easy way to order your food</p>
-          <h1>Choosing <span>Healthy</span><br /> and git<span>Fresh</span> Pizza</h1>
+          <h1>
+            Choosing <span>Healthy</span><br />
+            and <span>Fresh</span> Pizza
+          </h1>
           <p class="subtext">
             We offer the fastest and favorite pizza delivery services all over
             the country. <br />Search for your favorite pizza toppings here.
@@ -84,228 +114,223 @@
         <h3>new <span>in</span> menu</h3>
         <h1><span>special menu</span> for you</h1>
         <div class="text-li">
-          <div class="clas">
-            <h2>chicken piza</h2>
-          </div>
+          <h2 class="tab">chicken pizza</h2>
 
-          <h2>pepperoni</h2>
-          <h2>margherita</h2>
-          <h2>hawaiian</h2>
-          <h2>meat lover's pizza</h2>
+          <h2 class="tab">pepperoni</h2>
+          <h2 class="tab">margherita</h2>
+          <h2 class="tab">hawaiian</h2>
+          <h2 class="tab">meat lover's pizza</h2>
         </div>
       </div>
 
       <div class="big">
-        
-        <div class="chicken">
-        <div class="card">
-          <img
-            src="./images/barbecue-chicken-pizza.png"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>BBQ chicken pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2500</h3>
-            <button class="btn">add to cart</button>
+        <div class="category chicken">
+          <div class="card">
+            <img
+              src="./images/tandoori-chicken.png"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>BBQ chicken pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/tandoori-chicken.png"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Tandoori Chicken Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2000</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/tandoori-chicken.png"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Tandoori Chicken Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2000</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/tandoori-chicken.png"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Chicken kebab Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 1500</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/tandoori-chicken.png"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Chicken kebab Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 1500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
         </div>
 
         <!--------------------------------------------------------->
-        <div class="pepperoni">
-        <div class="card">
-          <img
-            src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>BBQ chicken pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2500</h3>
-            <button class="btn">add to cart</button>
+        <div class="category pepperoni">
+          <div class="card">
+            <img
+              src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>BBQ chicken pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2500</h3>
+              <button class="btn">add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Tandoori Chicken Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2000</h3>
+              <button class="btn">add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Chicken kebab Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 1500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
         </div>
-
-        <div class="card">
-          <img
-            src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Tandoori Chicken Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2000</h3>
-            <button class="btn">add to cart</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <img
-            src="./images/pexels-ramon-hernandez-243129494-17907810.jpg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Chicken kebab Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 1500</h3>
-            <button class="btn">add to cart</button>
-          </div>
-        </div>
-        </div>
-
 
         <!-------------------------------------------->
-        <div class="margherita">
-        <div class="card">
-          <img
-            src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>BBQ chicken pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2500</h3>
-            <button class="btn">add to cart</button>
+        <div class="category margherita">
+          <div class="card">
+            <img
+              src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>BBQ chicken pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Tandoori Chicken Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2000</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Tandoori Chicken Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2000</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Chicken kebab Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 1500</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/Margarita Pizza Margherita Italian Cuisine Tomato PNG.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Chicken kebab Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 1500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
         </div>
 
         <!---------------------------------------->
-        <div class="hawaiian">
-        <div class="card">
-          <img
-            src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>BBQ chicken pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2500</h3>
-            <button class="btn">add to cart</button>
+        <div class="category hawaiian">
+          <div class="card">
+            <img
+              src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>BBQ chicken pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Tandoori Chicken Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2000</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Tandoori Chicken Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2000</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
 
-        <div class="card">
-          <img
-            src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Chicken kebab Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 1500</h3>
-            <button class="btn">add to cart</button>
+          <div class="card">
+            <img
+              src="./images/Download Italian pizza with melted mozzarella cheese green olives tomato garnished vegetables for free.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Chicken kebab Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 1500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
-        </div>
         </div>
         <!------------------------------------------------------>
-        <div class="meatloverspizza">
-        <div class="card">
-          <img
-            src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>BBQ chicken pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2500</h3>
-            <button class="btn">add to cart</button>
+        <div class="category meatloverspizza">
+          <div class="card">
+            <img
+              src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>BBQ chicken pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2500</h3>
+              <button class="btn">add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Tandoori Chicken Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 2000</h3>
+              <button class="btn">add to cart</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
+              alt="Tandoori Chicken Pizza"
+            />
+            <div class="desc">
+              <h2>Chicken kebab Pizza</h2>
+              <p>(Cheese with Shrimp)</p>
+              <h3>Ksh. 1500</h3>
+              <button class="btn">add to cart</button>
+            </div>
           </div>
         </div>
-
-        <div class="card">
-          <img
-            src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Tandoori Chicken Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 2000</h3>
-            <button class="btn">add to cart</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <img
-            src="./images/Meat lover's pizza _ From Prospect Pizza, Hartford, CT_ _ Coyoty.jpeg"
-            alt="Tandoori Chicken Pizza"
-          />
-          <div class="desc">
-            <h2>Chicken kebab Pizza</h2>
-            <p>(Cheese with Shrimp)</p>
-            <h3>Ksh. 1500</h3>
-            <button class="btn">add to cart</button>
-          </div>
-        </div>
-        </div>
-
       </div>
 
       <div class="view">
@@ -431,5 +456,8 @@
         </div>
       </div>
     </footer>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/cart.js"></script>
   </body>
 </html>
